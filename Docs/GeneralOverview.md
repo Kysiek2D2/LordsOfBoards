@@ -11,6 +11,10 @@ It sources many ideas from existing _to-do applications_ and boards like Jira or
 
 General view of main application screen comes as a ___board___, divided into columns under which 
 a ___cards___ can be grouped.
+
+Further upgrade will include MCP so it can be used to orchestrate AI Agents to develop the 
+applications based on tasks from the ___boards___.
+
 ---
 
 Basic functional features
@@ -22,6 +26,8 @@ Basic functional features
 * ___Card___ can be related to another ___card___, or be made a ___child card___ by dragging
 it to another card. In that case, application should ask it card should be related, made child card etc.
 * ___User___ can tag another ___user___ in the ___card's___ ___comments section___.
+* AI Agents can be ___users___ and can pick tasks from ___cards___ and develop described features,
+create MR, merge to repo after the review.
 
 ---
 Non-functional features
@@ -48,7 +54,8 @@ It can contain:
 * ...more
 
 ### Card status
-Just a status of a card. Can be for example: _not started_, _blocked_, _in progress_, _finished_ etc.
+Just a status of a card. Can be for example: _not started_, _blocked_, _in progress_,
+_in review_, _finished_ etc.
 
 ### Comments
 It's a ___card's___ related comment. A ___card___ can have many ___comments___.
